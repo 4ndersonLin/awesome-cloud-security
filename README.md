@@ -211,16 +211,19 @@ A curated list of awesome cloud security related resources.
 # Bootcamps
 1. [On-Demand: DevSecOps: Beginner Edition Bootcamp](https://bootcamps.pentesteracademy.com/course/devsecops-on-demand) 
 2. [On-Demand: Cloud Security: AWS Edition Bootcamp](https://bootcamps.pentesteracademy.com/course/cloud-security-aws-on-demand) 
-3. [On-Demand: Container Security: Beginner Edition Bootcamp](https://bootcamps.pentesteracademy.com/course/container-security-on-demand) 
+3. [On-Demand: Container Security: Beginner Edition Bootcamp](https://bootcamps.pentesteracademy.com/course/container-security-on-demand)
+4. [Pwned Labs Cloud Security Bootcamps](https://pwnedlabs.io/bootcamps): On-demand attack and defense bootcamps for AWS, Azure, GCP, Kubernetes and AI, each with a 24-hour hands-on exam.
 
 # Trainings
-1. [Attacking and Defending AWS](https://resources.tryhackme.com/attacking-and-defending-aws) 
+1. [Attacking and Defending AWS](https://resources.tryhackme.com/attacking-and-defending-aws)
+2. [Pwned Labs Hands-on Cloud Security Training](https://pwnedlabs.io/bootcamps): Attack and defend live AWS, Azure, GCP, Kubernetes and AI environments.
 
 # Certifications
 1. [CCSP – Certified Cloud Security Professional](https://www.isc2.org/Certifications/CCSP) 
 2. [AWS Certified Security - Specialty](https://aws.amazon.com/certification/certified-security-specialty) 
 3. [Microsoft Certified: Azure Security Engineer Associate](https://learn.microsoft.com/en-us/certifications/azure-security-engineer) 
-4. [Certified Kubernetes Security Specialist (CKS)](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist) 
+4. [Certified Kubernetes Security Specialist (CKS)](https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist)
+5. [Pwned Labs Cloud Red Team certifications (ACRTP, MCRTP, GCRTP, KRTP, AISRTP)](https://pwnedlabs.io/bootcamps): Hands-on cloud security certifications earned through a 24-hour practical exam.
 
 # Resource
 - [AWS](#aws-1)
