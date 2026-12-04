@@ -86,6 +86,7 @@ A curated list of awesome cloud security related resources.
 
 ## Container
 * [auditkube](https://github.com/opszero/auditkube): Audit for for EKS, AKS and GKE for HIPAA/PCI/SOC2 compliance and cloud security.
+* [Docker Hub Registry MCP](https://github.com/theluckystrike/docker-hub-container-registry-mcp): Model Context Protocol server for inspecting Docker Hub container images, tag lists, multi-arch digests, and official repository metadata.
 * [Falco](https://github.com/falcosecurity/falco): Container runtime security.
 * [mkit](https://github.com/darkbitio/mkit): Managed kubernetes inspection tool.
 * [Open policy agent](https://www.openpolicyagent.org/): Policy-based control tool.
