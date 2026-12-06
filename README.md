@@ -74,6 +74,7 @@ A curated list of awesome cloud security related resources.
 * [pacbot](https://github.com/tmobile/pacbot): Policy as Code Bot.
 * [pacu](https://github.com/RhinoSecurityLabs/pacu): The AWS exploitation framework.
 * [PMapper](https://github.com/nccgroup/PMapper): A tool for quickly evaluating IAM permissions in AWS.
+* [PolicyCortex](https://github.com/PolicyCortex/policycortex-mcp): Multi-cloud governance, Continuous ATO, and open-source read-only MCP server for POA&M review and SHA3-256 compliance evidence verification (NIST SP 800-53, 800-171, CMMC, FedRAMP 20x, OSCAL 1.1.2).
 * [Prowler](https://github.com/toniblyx/prowler): Command line tool for AWS Security Best Practices Assessment, Auditing, Hardening and Forensics Readiness Tool.
 * [ScoutSuite](https://github.com/nccgroup/ScoutSuite): Multi-cloud security auditing tool.
 * [Security Monkey](https://github.com/Netflix/security_monkey): Monitors AWS, GCP, OpenStack, and GitHub orgs for assets and their changes over time.
