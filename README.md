@@ -93,6 +93,7 @@ A curated list of awesome cloud security related resources.
 ## SaaS
 * [aws-allowlister](https://github.com/salesforce/aws-allowlister): Automatically compile an AWS Service Control Policy with your preferred compliance frameworks.
 * [binaryalert](https://github.com/airbnb/binaryalert): Serverless S3 yara scanner.
+* [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp): MIT Cloudflare Workers MCP server exposing serverless security-audit, URL metadata, CI log compression, and developer utility endpoints.
 * [cloudsplaining](https://github.com/salesforce/cloudsplaining): An AWS IAM Security Assessment tool that identifies violations of least privilege and generates a risk-prioritized report.
 * [Cloud Guardrails](https://github.com/salesforce/cloud-guardrails): Rapidly cherry-pick cloud security guardrails by generating Terraform files that create Azure Policy Initiatives.
 * [Function Shield](https://github.com/puresec/FunctionShield): Protection/destection lib of aws lambda and gcp function.
