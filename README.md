@@ -83,6 +83,7 @@ A curated list of awesome cloud security related resources.
 * [Terrascan](https://github.com/accurics/terrascan): Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure.
 * [tfsec](https://github.com/liamg/tfsec): Static analysis powered security scanner for Terraform code.
 * [Zeus](https://github.com/DenizParlak/Zeus): AWS Auditing & Hardening Tool.
+* [oleg-x402-tools](https://x402.fored.id/mcp) - Remote Streamable HTTP MCP server & x402 v2 pay-per-call (Base USDC) suite with 89 deterministic security, DNS/TLS, OpenAPI, IaC, Web3, and supply-chain verification endpoints ([GitHub](https://github.com/foredstudio/oleg-x402-tools)).
 
 ## Container
 * [auditkube](https://github.com/opszero/auditkube): Audit for for EKS, AKS and GKE for HIPAA/PCI/SOC2 compliance and cloud security.
