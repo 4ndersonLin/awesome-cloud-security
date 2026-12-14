@@ -33,6 +33,7 @@ A curated list of awesome cloud security related resources.
 
 ## Benchmarks
 * [CIS Benchmark](https://www.cisecurity.org/cis-benchmarks/)
+* [QuorumProof 2026 MSP Vendor-Failure & Proof Index](https://quorumproof.com/index-2026/): Public open-JSON security benchmark covering 510 CISA KEVs, 18,340 regulatory breach filings, 2,500 SMB DMARC audits, and 275 RFC 9116 security.txt probes.
 
 # Tools
 - [Infrastructure](#infrastructure)
