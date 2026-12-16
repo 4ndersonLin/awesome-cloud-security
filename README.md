@@ -198,6 +198,7 @@ A curated list of awesome cloud security related resources.
 2. [CSA cloud security guidance v4](https://cloudsecurityalliance.org/artifacts/security-guidance-v4/)
 3. [Appsecco provides training](https://github.com/appsecco/breaking-and-pwning-apps-and-servers-aws-azure-training)
 4. [Cloud Risk Encyclopedia by Orca Security](https://orca.security/resources/cloud-risk-encyclopedia/): 900+ documented cloud security risks, with ability to filter by cloud vendor, compliance framework, risk category, and criticality.
+5. [Misconfigured by Default + K8s Misconfiguration Benchmark](https://doi.org/10.5281/zenodo.24843938): Empirical study of Kubernetes misconfigurations in 16,243 real-world manifests, with an open benchmark of 457 adjudicated findings (25 rules, true/false-positive labels) for evaluating manifest scanners. Preprint: https://doi.org/10.5281/zenodo.24297704
 
 # Free Courses
 1. [AWS Security](https://www.youtube.com/playlist?list=PL0-xwzAwzllw_dvNfabV28-bpAEoMchd3)
