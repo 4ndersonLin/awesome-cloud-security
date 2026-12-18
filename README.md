@@ -48,6 +48,7 @@ A curated list of awesome cloud security related resources.
 * [aws-vault](https://github.com/99designs/aws-vault): A vault for securely storing and accessing AWS credentials in development environments.
 * [awspx](https://github.com/FSecureLABS/awspx): A graph-based tool for visualizing effective access and resource relationships within AWS.
 * [azucar](https://github.com/nccgroup/azucar): A security auditing tool for Azure environments
+* [BurnValve FinOps Gate](https://github.com/PastLiiight/burnvalve-finops-gate-action): Offline GitHub Marketplace Action that audits Terraform, Kubernetes, serverless, and LLM API diffs for cloud cost traps, runaway token loops, and missing budget guardrails with SARIF 2.1.0 output.
 * [checkov](https://github.com/bridgecrewio/checkov): A static code analysis tool for infrastructure-as-code.
 * [cloud-forensics-utils](https://github.com/google/cloud-forensics-utils): A python lib for DF & IR on the cloud.
 * [Cloud-Katana](https://github.com/Azure/Cloud-Katana): Automate the execution of simulation steps in multi-cloud and hybrid cloud environments.
