@@ -225,6 +225,7 @@ A curated list of awesome cloud security related resources.
 # Resource
 - [AWS](#aws-1)
 - [Others](#others-1)
+- [CyberInsights Security Checklists](https://github.com/virdiharry12/cyberinsights-security-checklists) - Open-source CSV verification checklists for AWS, Azure, Entra ID, Kubernetes, and software supply chain hardening.
 
 ## AWS
 1. [Bucket search by grayhatwarfare](https://buckets.grayhatwarfare.com/)
