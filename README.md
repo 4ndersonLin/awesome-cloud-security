@@ -85,6 +85,7 @@ A curated list of awesome cloud security related resources.
 * [Zeus](https://github.com/DenizParlak/Zeus): AWS Auditing & Hardening Tool.
 
 ## Container
+* [AgentVault](https://github.com/ofraMesseJ/AgentVault): Hardened Docker AI agent execution runtime with 9 native sandboxed tools, WebSocket gateway, and multi-model/Ollama support.
 * [auditkube](https://github.com/opszero/auditkube): Audit for for EKS, AKS and GKE for HIPAA/PCI/SOC2 compliance and cloud security.
 * [Falco](https://github.com/falcosecurity/falco): Container runtime security.
 * [mkit](https://github.com/darkbitio/mkit): Managed kubernetes inspection tool.
