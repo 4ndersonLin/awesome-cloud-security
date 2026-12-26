@@ -48,6 +48,7 @@ A curated list of awesome cloud security related resources.
 * [aws-vault](https://github.com/99designs/aws-vault): A vault for securely storing and accessing AWS credentials in development environments.
 * [awspx](https://github.com/FSecureLABS/awspx): A graph-based tool for visualizing effective access and resource relationships within AWS.
 * [azucar](https://github.com/nccgroup/azucar): A security auditing tool for Azure environments
+* [CertCliff 2027](https://github.com/NGrey9/certcliff-2027): Zero-dependency TLS X.509 and Kubernetes cert-manager auditor (CLI, GitHub Action, MCP server) for CA/B Forum SC-081v3 100-day validity limits and Chrome 164 CA distrust.
 * [checkov](https://github.com/bridgecrewio/checkov): A static code analysis tool for infrastructure-as-code.
 * [cloud-forensics-utils](https://github.com/google/cloud-forensics-utils): A python lib for DF & IR on the cloud.
 * [Cloud-Katana](https://github.com/Azure/Cloud-Katana): Automate the execution of simulation steps in multi-cloud and hybrid cloud environments.
