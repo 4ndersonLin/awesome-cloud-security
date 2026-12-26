@@ -43,6 +43,7 @@ A curated list of awesome cloud security related resources.
 
 ## Infrastructure
 * [aws_pwn](https://github.com/dagrz/aws_pwn): A collection of AWS penetration testing junk
+* [zero-egress-compliance-gate](https://github.com/Liebreich-Software/zero-egress-compliance-gate) - MIT-licensed offline CI/CD gate for secret scanning, GDPR PII detection, and EU DORA/NIS2/ISO 27001 checks with zero external data egress.
 * [aws_ir](https://github.com/ThreatResponse/aws_ir): Python installable command line utility for mitigation of instance and key compromises.
 * [aws-firewall-factory](https://github.com/globaldatanet/aws-firewall-factory): Deploy, update, and stage your WAFs while managing them centrally via FMS.
 * [aws-vault](https://github.com/99designs/aws-vault): A vault for securely storing and accessing AWS credentials in development environments.
