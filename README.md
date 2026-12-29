@@ -42,6 +42,7 @@ A curated list of awesome cloud security related resources.
 - [Native tools](#nativetools)
 
 ## Infrastructure
+* [AttestKit](https://github.com/shahzadifizza184-ai/attestkit): MIT-licensed off-host Merkle verifier for AWS S3 application and canary telemetry; complements CloudTrail log validation with read-only s3:GetObject auditor replay.
 * [aws_pwn](https://github.com/dagrz/aws_pwn): A collection of AWS penetration testing junk
 * [aws_ir](https://github.com/ThreatResponse/aws_ir): Python installable command line utility for mitigation of instance and key compromises.
 * [aws-firewall-factory](https://github.com/globaldatanet/aws-firewall-factory): Deploy, update, and stage your WAFs while managing them centrally via FMS.
