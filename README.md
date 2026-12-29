@@ -182,6 +182,7 @@ A curated list of awesome cloud security related resources.
 3. [MITRE ATT&CK Matrices of AWS](https://attack.mitre.org/matrices/enterprise/cloud/aws/)
 4. [AWS security workshops](https://github.com/aws-samples/aws-security-workshops)
 5. [ThreatModel for Amazon S3](https://github.com/trustoncloud/threatmodel-for-aws-s3): Library of all the attack scenarios on Amazon S3, and how to mitigate them following a risk-based approach
+6. [Securing AWS Labs CLI Agent Orchestrator](https://hackerbane.com/case-studies/aws-cli-agent-orchestrator): Technical walkthrough of three merged security fixes shipped in v2.5.3 covering terminal access boundaries, unknown agent role handling, and empty tool allowlists.
 ## Azure
 1. [Overiew of Azure Security](https://azure.microsoft.com/en-us/overview/security/)
 2. [Azure security fundamentals](https://docs.microsoft.com/en-us/azure/security/fundamentals/)
